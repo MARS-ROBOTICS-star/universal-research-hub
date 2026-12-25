@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Secrets & local env
+.env
+.env.local
+*.pem
+*.key
+
+# Local corpora & runtime databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.npy
+*.log
+.DS_Store
